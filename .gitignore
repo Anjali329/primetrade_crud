@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.*.local
+dist/
+build/
+coverage/
+
+# Prisma SQLite database
+*.db
+*.db-journal
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
